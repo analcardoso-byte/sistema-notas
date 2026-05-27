@@ -1,0 +1,8 @@
+=== RELÁTORIO ===
+a - Média:7 - Aprovado
+b - Média:4 - Reprovado
+c - Média:8 - Aprovado
+d - Média:9 - Aprovado
+e - Média:4 - Reprovado
+
+Resumo: 3 aprovados, 0 em recuperação, 2 reprovados, 
